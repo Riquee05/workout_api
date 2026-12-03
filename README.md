@@ -1,4 +1,17 @@
-# FastAPI
+# Workout API
+
+**Projeto de estudo — API assíncrona para cadastro de atletas, categorias e centros de treinamento.**
+
+Exercício educacional para praticar desenvolvimento de APIs REST, modelagem relacional, migrações de banco de dados e validação de dados.
+
+**Stack:** Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Pydantic · Docker
+
+[Como executar](#execução-da-api) · [Modelagem de dados](#modelagem-de-entidade-e-relacionamento---mer)
+
+A documentação original do estudo foi preservada abaixo, inclusive os desafios propostos, que não devem ser confundidos com funcionalidades concluídas.
+
+## Material e documentação do estudo
+
 ### Quem é o FastAPi?
 Framework FastAPI, alta performance, fácil de aprender, fácil de codar, pronto para produção.
 FastAPI é um moderno e rápido (alta performance) framework web para construção de APIs com Python 3.6 ou superior, baseado nos type hints padrões do Python.
